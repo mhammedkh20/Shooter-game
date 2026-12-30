@@ -6,6 +6,14 @@ A 3D tactical wave shooter seen from an angled camera. Soldiers, robots and crea
 
 ![Fight on the desktop version](screenshots/desktop/02_fight.jpg)
 
+## Download · تنزيل
+
+**[Download the Android version (APK, 82 MB) · نزّل نسخة الأندرويد](https://github.com/mhammedkh20/Shooter-game/releases/latest/download/BONECLAN-Night-Ops.apk)**
+
+Trial version for Android 9 or newer. Open the file on your phone and allow installing from this source when it asks.
+
+نسخة تجريبية لأندرويد 9 أو أحدث. افتح الملف من جوالك ووافق على التركيب لما يسألك.
+
 ## Mobile · الجوال
 
 Pictures taken on Android 15 (emulator).
