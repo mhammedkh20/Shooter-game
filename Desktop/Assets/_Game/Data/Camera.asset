@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f79d9c565e5634fea9d5337870bb26b1, type: 3}
+  m_Name: Camera
+  m_EditorClassIdentifier: Assembly-CSharp::BoneClan.CameraData
+  defaultView:
+    pitch: 44
+    fov: 38
+    distance: 14
+  aimView:
+    pitch: 44
+    fov: 38
+    distance: 12
+  wideView:
+    pitch: 48
+    fov: 38
+    distance: 18
+  blendTime: 0.35
+  screenUpOffset: 1.5
+  cursorWeight: 0.35
+  cursorWeightAim: 0.5
+  smoothTime: 0.13
+  maxUp: 3.6
+  maxDown: 4.5
+  maxSide: 5

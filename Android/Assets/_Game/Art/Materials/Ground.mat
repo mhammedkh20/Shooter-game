@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Ground
+  m_Shader: {fileID: 4800000, guid: c5fc5f360e3c84a5497110374505d1f3, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Data:
+        m_Texture: {fileID: 2800000, guid: 5ccec0b0323eb4ebeb0ae19c9a98cb7e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormal:
+        m_Texture: {fileID: 2800000, guid: c28d3ebafec424d7693f3faa44456fcd, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Macro:
+        m_Texture: {fileID: 2800000, guid: 977e94ec7cd0c439e8e2abd39af131d6, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TileNormal:
+        m_Texture: {fileID: 2800000, guid: 22d8722aa667545ce837aeb70483a744, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Tyres:
+        m_Texture: {fileID: 2800000, guid: 4ea493c8d4d604e488888b64c63059c8, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Contrast: 2
+    - _DampSmoothness: 0.42
+    - _DetailStrength: 0.6
+    - _Grey: 0.9
+    - _GridStrength: 0.6
+    - _Lift: 2.8
+    - _MacroSize: 64
+    - _NormalStrength: 1
+    - _PaintAmount: 0.6
+    - _TileSize: 8
+    m_Colors:
+    - _ColorDark: {r: 0.08599999, g: 0.12899995, b: 0.22699997, a: 1}
+    - _ColorLight: {r: 0.10599997, g: 0.15299997, b: 0.25899997, a: 1}
+    - _DirtColor: {r: 0.16999996, g: 0.16499996, b: 0.16999996, a: 1}
+    - _GridColor: {r: 0.26999995, g: 0.32999998, b: 0.43999997, a: 1}
+    - _PaintColor: {r: 0.54999995, g: 0.4699999, b: 0.26999995, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

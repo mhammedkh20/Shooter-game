@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 283953ace1349468db076e391add3f94, type: 3}
+  m_Name: WeaponData_BC17
+  m_EditorClassIdentifier: Assembly-CSharp::BoneClan.WeaponData
+  displayName: BC-17
+  roundsPerMinute: 600
+  magazine: 30
+  reserve: 120
+  ammoPerWave: 60
+  damage: 22
+  range: 60
+  reloadTime: 1.15
+  impulse: 14
+  spreadStill: 0.6
+  spreadMoving: 2.4
+  spreadPerShot: 0.55
+  spreadMax: 4.5
+  spreadRecovery: 9
+  spreadAimMultiplier: 0.45
+  recoilKick: 1.1
+  tracerWidth: 0.012
+  tracerAlpha: 0.45
+  tracerMin: 0.04
+  tracerMax: 0.09
+  muzzleTime: 0.05
+  muzzleLightRange: 3.5
+  muzzleLightIntensity: 5
+  magOutAt: 0.2
+  magFreshAt: 0.5
+  magInAt: 0.76
+  boltAt: 0.9
+  droppedMagazineLife: 12

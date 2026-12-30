@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efa6c91a674da456a96de031bf84f37b, type: 3}
+  m_Name: WaveConfig
+  m_EditorClassIdentifier: Assembly-CSharp::BoneClan.WaveConfig
+  firstDelay: 3
+  breakTime: 6
+  baseCount: 4
+  addPerWave: 2
+  maxAlive: 40
+  eliteEvery: 5
+  robotShare: 0.12
+  robotPerWave: 0.02
+  robotMax: 0.3
+  creatureShare: 0.3
+  healthPerWave: 0.06
+  speedPerWave: 0.03
+  speedMax: 0.35
+  accuracyPerWave: 0.04
+  eliteScale: 1.3
+  eliteHealth: 3
+  eliteScore: 3
+  gateWarning: 1
+  groupPause: 1.6
+  shootersBase: 2
+  shootersPerWave: 0.5
+  shootersMax: 6
+  scorePerWave: 250
+  healPerWave: 25
+  pickupHeal: 25
+  comboTime: 2.5
+  comboStep: 0.25

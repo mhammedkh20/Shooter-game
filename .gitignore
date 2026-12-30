@@ -1,0 +1,12 @@
+# Unity makes these again by itself
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Bb]uilds/
+**/[Oo]bj/
+*.csproj
+*.sln*
+.vscode/
+.DS_Store
+__pycache__/

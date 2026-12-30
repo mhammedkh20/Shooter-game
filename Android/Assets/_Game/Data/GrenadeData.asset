@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 863c0c1f14b6d49b8bf5e5b8e46cb9c3, type: 3}
+  m_Name: GrenadeData
+  m_EditorClassIdentifier: Assembly-CSharp::BoneClan.GrenadeData
+  minRange: 2
+  maxRange: 14
+  arcHeight: 2.6
+  releaseDelay: 0.1
+  fuse: 1.6
+  cooldown: 5
+  radius: 4.5
+  damage: 120
+  falloff: 1.5
+  behindCover: 0.35
+  selfDamage: 0.35
+  barrelImpulse: 95
+  enemyKnockback: 7
+  breakWoodRadius: 3
